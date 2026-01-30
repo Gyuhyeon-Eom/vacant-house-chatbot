@@ -73,7 +73,7 @@
 ## Tech Stack
 
 - LangChain / LangGraph: LLM 오케스트레이션
-- vLLM: LLM 서빙 (Qwen, Solar 등)
+- vLLM: LLM 서빙 (gpt-oss-20b)
 - Triton Inference Server: BGE-M3 임베딩
 - Oracle DB: 매물/통계 데이터
 - Elasticsearch: 정책 문서 하이브리드 검색
@@ -104,7 +104,7 @@ POST /api/v1/feedback
 ```bash
 # LLM
 VLLM_URL=http://localhost:8000/v1
-VLLM_MODEL=Qwen/Qwen2.5-32B-Instruct
+VLLM_MODEL=gpt-oss-20b
 
 # Embedding
 TRITON_URL=localhost:8001
